@@ -2,16 +2,17 @@ var aria = document.getElementById("aria");
 var price = document.getElementById("price");
 var ariaError = document.getElementById("ariaError");
 var priceError = document.getElementById("priceError");
-var ariaInput = document.getElementById("ariaInput");
-var priceInput = document.getElementById("priceInput");
 var result = document.getElementById("result");
+var resultText = document.getElementById("resultText");
+var verdictText = document.getElementById("verdictText");
 
-document.getElementById("calcBtn").addEventListener("click", function(){
-    var a = parseFloat(aria.value);
+document.getElementById("calcBtn").addEventListener("click", function () {
+    var s = parseFloat(aria.value);
     var p = parseFloat(price.value);
     var greseli = 0;
 
-    if (a >= 20 && a <= 300) {
+    // suprafața
+    if (s >= 20 && s <= 300) {
         aria.classList.remove("invalid");
         ariaError.style.display = "none";
     } else {
@@ -31,6 +32,35 @@ document.getElementById("calcBtn").addEventListener("click", function(){
 
     if (greseli > 0) {
         result.style.display = "none";
+    } else {
+        var total = s * p;
+
+        if (total < 40000) {
+            verdictText.textContent = "Se poate plăti în rate";
+            result.className = "result green";
+        } else if (total < 80000) {
+            verdictText.textContent = "Recomandăm un credit ipotecar";
+            result.className = "result orange";
+        } else {
+            verdictText.textContent = "Apartament premium";
+            result.className = "result red";
+        }
+
+        resultText.textContent = "Apartamentul costă " + total + " euro";
+        result.style.display = "block";
     }
 
-});
+
+}
+
+);
+
+document.getElementById("clearBtn").addEventListener("click", function () {
+    aria.value = "";
+    price.value = "";
+    result.style.display = "none";
+    aria.classList.remove("invalid");
+    price.classList.remove("invalid");
+    ariaError.style.display = "none";
+    priceError.style.display = "none";
+}); 
