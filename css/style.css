@@ -1,0 +1,102 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #22313f;
+    font-family: Arial, sans-serif;
+}
+
+.box {
+    width: 340px;
+    background: white;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.subtitlu {
+    margin: 2px 0 15px;
+    font-size: 13px;
+    color: gray;
+}
+
+.titluInput {
+    display: block;
+    margin-top: 12px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    margin-top: 5px;
+    padding: 9px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+input.invalid {
+    border-color: #e63946;
+}
+
+.error-msg {
+    display: none;
+    margin: 4px 0 0;
+    font-size: 11px;
+    color: #e63946;
+}
+
+.btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    color: white;
+    background: #3fa7d6;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.btn-clear {
+    margin-top: 8px;
+    background: gray;
+}
+
+.resultat {
+    display: none;
+    margin-top: 15px;
+    padding: 12px;
+    border-radius: 6px;
+    color: white;
+    text-align: center;
+}
+
+.resultat    p {
+    margin: 3px 0;
+}
+
+#resultText {
+    font-weight: bold;
+}
+
+.green {
+    background: #2a9d8f;
+}
+
+.orange {
+    background: #e9a03b;
+}
+
+.red {
+    background: #c0392b;
+}
