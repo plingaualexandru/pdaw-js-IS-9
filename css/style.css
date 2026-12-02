@@ -72,7 +72,7 @@ input.invalid {
     background: gray;
 }
 
-.resultat {
+.rezultat {
     display: none;
     margin-top: 15px;
     padding: 12px;
@@ -81,7 +81,7 @@ input.invalid {
     text-align: center;
 }
 
-.resultat    p {
+.rezultat p {
     margin: 3px 0;
 }
 
