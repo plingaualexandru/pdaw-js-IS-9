@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Nordului</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="box">
+        <h1>🏠 Casa Nordului</h1>
+        <p class="subtitlu">Cât costă apartamentul?</p>
+
+        <label>Suprafața, m²</label>
+        <input type="text" id="aria">
+        <p class="error-msg" id="ariaError">Suprafața e între 20 și 300 m²</p>
+
+        <label>Prețul pe m², euro</label>
+        <input type="text" id="price">
+        <p class="error-msg" id="priceError">Prețul e între 300 și 3000 euro</p>
+
+        <button id="calcBtn" class="btn">Calculează</button>
+        <button id="clearBtn" class="btn btn-clear">Șterge</button>
+
+        <div id="result" class="result">
+            <p id="resultText"></p>
+            <p id="verdictText"></p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
